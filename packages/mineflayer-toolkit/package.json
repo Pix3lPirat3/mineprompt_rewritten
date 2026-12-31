@@ -66,7 +66,7 @@
   "license": "ISC",
   "dependencies": {
     "ajv": "^8.20.0",
-    "prismarine-nbt": "^2.8.0",
+    "prismarine-nbt": "^2.10.0",
     "vec3": "^0.2.0"
   },
   "peerDependencies": {
